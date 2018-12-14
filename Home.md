@@ -1,1 +1,1 @@
-Welcome to the snyk wiki! By: MOHAMMED ISRAIL
+Welcome to the snyk wiki!
